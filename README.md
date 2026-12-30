@@ -6,7 +6,7 @@
 
 A travel scrapbook skill for Codex — photographs, handmade stickers, and letters from the road.
 
-[翻阅美西手帐](https://carpediem67.github.io/letters-from-elsewhere/) · [看制作过程](https://carpediem67.github.io/letters-from-elsewhere/process.html) · [下载 v1.0.0](https://github.com/carpediem67/letters-from-elsewhere/releases/tag/v1.0.0) · [安装](#安装)
+[翻阅美西手帐](https://qing1ai.github.io/letters-from-elsewhere/) · [看制作过程](https://qing1ai.github.io/letters-from-elsewhere/process.html) · [下载 v1.0.0](https://github.com/carpediem67/letters-from-elsewhere/releases/tag/v1.0.0) · [安装](#安装)
 
 </div>
 
@@ -24,7 +24,7 @@ A travel scrapbook skill for Codex — photographs, handmade stickers, and lette
 
 这是一册公开摄影素材演示，摄影来自不同作者，不代表同一位旅客的真实行程。原照片保留自然光与人物；贴纸由图像工具编辑，属于可能重绘细节的衍生创作，不承诺逐像素精确抠图。摄影作者、许可与页面用途见 [来源清单](examples/western/SOURCES.md)。
 
-- [在线翻阅](https://carpediem67.github.io/letters-from-elsewhere/)：桌面双页、手机单页，按钮与方向键翻页。
+- [在线翻阅](https://qing1ai.github.io/letters-from-elsewhere/)：桌面双页、手机单页，按钮与方向键翻页。
 - [下载离线 HTML](https://github.com/carpediem67/letters-from-elsewhere/releases/download/v1.0.0/western-journal.html)：约 43 MB，下载后用浏览器打开，无需联网阅读。
 - [下载 15 页 PNG](https://github.com/carpediem67/letters-from-elsewhere/releases/download/v1.0.0/letters-from-elsewhere-west-15-pages.zip)：每页 **1200 × 1600**，与阅读器使用同一份画面。
 - [制作过程与设计取舍](examples/western/PROCESS.md)：摄影输入、贴纸、成页、文案修订和实际提示词。
